@@ -62,20 +62,21 @@ spring.datasource.password=${POSTGRES_DB_PASSWORD}
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+```
 
 
-## How to Run the Project
+### How to Run the Project
 
-1. Backend (Spring Boot)
-cd backend/smart-farm-ai
-./mvnw spring-boot:run
+- Backend (Spring Boot)
+    cd backend/smart-farm-ai
+    ./mvnw spring-boot:run
 
-2. Frontend (React)
-cd frontend/smart-farm-ui
-npm install
-npm run dev
+- Frontend (React)
+    cd frontend/smart-farm-ui
+    npm install
+    npm run dev
 
-🌍 Language Support:
+### Language Support:
 
 - English
 - Hindi
@@ -83,7 +84,7 @@ npm run dev
 - Odia
 AI responses are dynamically generated in the user’s selected language.
 
-🧠 Future Enhancements:
+### Future Enhancements:
 
 - Mobile app support
 - Scheduled weather alerts
